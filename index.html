@@ -188,7 +188,7 @@
                 </div>
         
                 <!-- Carousel for Keynote Speakers -->
-                <div id="speakersCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div id="speakersCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="false" data-bs-wrap="true">
                     <div class="carousel-inner">
                         <!-- Speaker 1 -->
                         <div class="carousel-item active">
@@ -701,6 +701,40 @@
     <script src="public/assets/contactform/contactform.js"></script>
     <script src="public/assets/js/main.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    (function initSpeakersSlideshow() {
+        const carouselEl = document.getElementById('speakersCarousel');
+        if (!carouselEl || typeof bootstrap === 'undefined' || !bootstrap.Carousel) return;
+
+        const carousel = bootstrap.Carousel.getOrCreateInstance(carouselEl, {
+            interval: 3000,
+            pause: false,
+            wrap: true,
+            ride: 'carousel'
+        });
+        carousel.cycle();
+
+        const indicators = carouselEl.querySelectorAll('.carousel-indicators-modern button');
+        carouselEl.addEventListener('slide.bs.carousel', function (e) {
+            indicators.forEach(function (btn, idx) {
+                const isActive = idx === e.to;
+                btn.classList.toggle('active', isActive);
+                if (isActive) {
+                    btn.setAttribute('aria-current', 'true');
+                } else {
+                    btn.removeAttribute('aria-current');
+                }
+            });
+        });
+
+        carouselEl.querySelectorAll('[data-bs-slide], [data-bs-slide-to]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                setTimeout(function () { carousel.cycle(); }, 50);
+            });
+        });
+    })();
+    </script>
 
     <script>
     const countDownDate = new Date("July 30, 2027 09:00:00").getTime();
