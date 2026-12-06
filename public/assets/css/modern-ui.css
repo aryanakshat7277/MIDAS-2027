@@ -2089,14 +2089,42 @@ body.mobile-nav-active #mobile-nav {
   box-shadow: 0 4px 12px rgba(12, 46, 138, 0.08);
 }
 
-.contact-person-header {
+.contact-person-top {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 4px;
+  gap: 12px;
   width: 100%;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
+}
+
+.contact-person-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #ffffff;
+  border: 2px solid rgba(12, 46, 138, 0.16);
+  box-shadow: 0 2px 8px rgba(12, 46, 138, 0.12);
+}
+
+.contact-person-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 15%;
+  display: block;
+}
+
+.contact-person-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+  text-align: left;
 }
 
 .contact-person-name {
@@ -3287,7 +3315,7 @@ body.mobile-nav-active #mobile-nav {
 /* Executive Profile Item */
 .exec-profile-item {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 16px;
   padding: 12px 14px;
   background: #f8fafc;
@@ -3303,8 +3331,8 @@ body.mobile-nav-active #mobile-nav {
 }
 
 .exec-avatar {
-  width: 44px;
-  height: 44px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-dark) 100%);
   color: #ffffff;
@@ -3313,7 +3341,24 @@ body.mobile-nav-active #mobile-nav {
   justify-content: center;
   font-size: 18px;
   flex-shrink: 0;
-  box-shadow: 0 2px 6px rgba(12, 46, 138, 0.2);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(12, 46, 138, 0.18);
+}
+
+.exec-avatar.has-photo {
+  background: #ffffff;
+  border: 2px solid rgba(12, 46, 138, 0.15);
+}
+
+.exec-avatar img,
+.convener-avatar img,
+.member-avatar-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 15%;
+  display: block;
+  border-radius: 50%;
 }
 
 .exec-info {
@@ -3352,6 +3397,26 @@ body.mobile-nav-active #mobile-nav {
   padding: 14px 16px;
   transition: all var(--transition-fast);
   border-left: 3px solid var(--accent-teal);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+}
+
+.convener-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #ffffff;
+  border: 2px solid rgba(12, 46, 138, 0.15);
+  box-shadow: 0 2px 6px rgba(12, 46, 138, 0.12);
+}
+
+.convener-card-body {
+  flex: 1;
+  min-width: 0;
 }
 
 .convener-card-mini:hover {
@@ -3442,7 +3507,7 @@ body.mobile-nav-active #mobile-nav {
   padding: 12px 14px;
   transition: all var(--transition-fast);
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 12px;
   height: 100%;
 }
@@ -3455,23 +3520,34 @@ body.mobile-nav-active #mobile-nav {
 }
 
 .member-avatar-badge {
-  width: 34px;
-  height: 34px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   background: rgba(12, 46, 138, 0.06);
   color: var(--primary-navy);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
+  font-size: 16px;
   flex-shrink: 0;
-  margin-top: 2px;
+  overflow: hidden;
   transition: all var(--transition-fast);
+}
+
+.member-avatar-badge.has-photo {
+  background: #ffffff;
+  border: 2px solid rgba(12, 46, 138, 0.14);
+  box-shadow: 0 2px 6px rgba(12, 46, 138, 0.1);
 }
 
 .committee-member-tile:hover .member-avatar-badge {
   background: var(--accent-teal);
   color: var(--primary-navy);
+}
+
+.committee-member-tile:hover .member-avatar-badge.has-photo {
+  background: #ffffff;
+  border-color: var(--accent-teal);
 }
 
 .member-tile-info {
@@ -4301,9 +4377,16 @@ a, p, span, li, h1, h2, h3, h4, h5, h6 {
   }
   
   .exec-avatar {
-    width: 38px !important;
-    height: 38px !important;
+    width: 46px !important;
+    height: 46px !important;
     font-size: 15px !important;
+  }
+
+  .convener-avatar,
+  .member-avatar-badge,
+  .contact-person-avatar {
+    width: 44px !important;
+    height: 44px !important;
   }
   
   .exec-name {
