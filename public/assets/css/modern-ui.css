@@ -4756,5 +4756,206 @@ a, p, span, li, h1, h2, h3, h4, h5, h6 {
   }
 }
 
+/* ==========================================================================
+   FULLSCREEN PORTRAIT LIGHTBOX (Committees & Contact Us)
+   ========================================================================== */
+.exec-avatar.has-photo,
+.convener-avatar,
+.member-avatar-badge.has-photo,
+.contact-person-avatar {
+  cursor: zoom-in;
+  position: relative;
+}
+
+.exec-avatar.has-photo img,
+.convener-avatar img,
+.member-avatar-badge.has-photo img,
+.contact-person-avatar img {
+  transition: transform 0.25s ease;
+}
+
+.exec-avatar.has-photo:hover img,
+.exec-avatar.has-photo:focus-visible img,
+.convener-avatar:hover img,
+.convener-avatar:focus-visible img,
+.member-avatar-badge.has-photo:hover img,
+.member-avatar-badge.has-photo:focus-visible img,
+.contact-person-avatar:hover img,
+.contact-person-avatar:focus-visible img {
+  transform: scale(1.06);
+}
+
+.exec-avatar.has-photo:focus-visible,
+.convener-avatar:focus-visible,
+.member-avatar-badge.has-photo:focus-visible,
+.contact-person-avatar:focus-visible {
+  outline: none;
+  border-color: var(--accent-teal);
+  box-shadow: 0 0 0 3px rgba(80, 216, 175, 0.45);
+}
+
+body.midas-lightbox-open {
+  overflow: hidden;
+}
+
+.midas-portrait-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(7, 15, 38, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 68px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.midas-portrait-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.midas-lightbox-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+  text-align: center;
+  transform: scale(0.96);
+  transition: transform 0.22s ease;
+}
+
+.midas-portrait-lightbox.is-open .midas-lightbox-stage {
+  transform: scale(1);
+}
+
+.midas-lightbox-img {
+  width: clamp(260px, 56vh, 480px);
+  max-width: 82vw;
+  max-height: 74vh;
+  height: auto;
+  aspect-ratio: 5 / 6;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 3px solid rgba(255, 255, 255, 0.24);
+  background: #0f172a;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+  display: block;
+}
+
+.midas-lightbox-caption {
+  margin-top: 16px;
+  max-width: 520px;
+}
+
+.midas-lightbox-name {
+  margin: 0 0 4px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.midas-lightbox-role {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.midas-lightbox-counter {
+  margin-top: 8px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #50d8af;
+  letter-spacing: 0.4px;
+}
+
+.midas-lightbox-close,
+.midas-lightbox-nav {
+  position: fixed;
+  z-index: 100000;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.midas-lightbox-close:hover,
+.midas-lightbox-nav:hover {
+  background: var(--accent-teal);
+  border-color: var(--accent-teal);
+  color: #081e5b;
+}
+
+.midas-lightbox-close {
+  top: 18px;
+  right: 20px;
+}
+
+.midas-lightbox-prev {
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.midas-lightbox-next {
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 575.98px) {
+  .midas-portrait-lightbox {
+    padding: 64px 16px 76px;
+  }
+
+  .midas-lightbox-img {
+    width: clamp(220px, 78vw, 340px);
+    max-width: 86vw;
+    max-height: 62vh;
+  }
+
+  .midas-lightbox-name {
+    font-size: 17.5px;
+  }
+
+  .midas-lightbox-role {
+    font-size: 13px;
+  }
+
+  .midas-lightbox-prev,
+  .midas-lightbox-next {
+    top: auto;
+    bottom: 18px;
+    transform: none;
+  }
+
+  .midas-lightbox-prev {
+    left: calc(50% - 54px);
+  }
+
+  .midas-lightbox-next {
+    right: calc(50% - 54px);
+  }
+}
+
 
 
