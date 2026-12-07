@@ -2485,7 +2485,7 @@ body.mobile-nav-active #mobile-nav {
   overflow: hidden;
   background: linear-gradient(155deg, #07194b 0%, #0b2670 55%, #06143b 100%) !important;
   color: #cbd5e1 !important;
-  padding: 46px 0 24px !important;
+  padding: 28px 0 16px !important;
   border-top: none !important;
 }
 
@@ -2519,23 +2519,23 @@ body.mobile-nav-active #mobile-nav {
 .footer-grid {
   display: grid;
   grid-template-columns: 1.35fr 1.05fr 1.15fr;
-  gap: 32px;
+  gap: 28px;
   align-items: start;
 }
 
 .footer-brand-lockup {
   display: flex;
   align-items: flex-start;
-  gap: 16px;
+  gap: 14px;
 }
 
 .footer-logo-img {
-  width: 62px;
-  height: 62px;
+  width: 54px;
+  height: 54px;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid rgba(80, 216, 175, 0.55);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 0 0 0 4px rgba(80, 216, 175, 0.12);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 0 0 0 3px rgba(80, 216, 175, 0.12);
   flex-shrink: 0;
   background: #ffffff;
 }
@@ -2544,13 +2544,13 @@ body.mobile-nav-active #mobile-nav {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 8px;
+  gap: 8px;
+  margin-bottom: 5px;
 }
 
 .footer-brand-title {
   color: #ffffff;
-  font-size: 20px;
+  font-size: 18.5px;
   font-weight: 800;
   letter-spacing: 0.02em;
   margin: 0;
@@ -2560,21 +2560,21 @@ body.mobile-nav-active #mobile-nav {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 700;
   color: #50d8af;
   background: rgba(80, 216, 175, 0.12);
   border: 1px solid rgba(80, 216, 175, 0.35);
   border-radius: 999px;
-  padding: 3px 10px;
+  padding: 2px 9px;
   letter-spacing: 0.2px;
 }
 
 .footer-brand-desc {
   color: #cbd5e1;
-  font-size: 13.5px;
-  line-height: 1.6;
-  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.48;
+  margin: 0 0 9px;
 }
 
 .footer-brand-desc strong {
@@ -2585,27 +2585,27 @@ body.mobile-nav-active #mobile-nav {
 .footer-meta-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
 }
 
 .footer-meta-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 12px;
+  gap: 5px;
+  font-size: 11.5px;
   font-weight: 600;
   color: #e2e8f0 !important;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 8px;
-  padding: 5px 10px;
+  border-radius: 7px;
+  padding: 3px 9px;
   text-decoration: none !important;
   transition: all 0.2s ease;
 }
 
 .footer-meta-pill i {
   color: #50d8af;
-  font-size: 11.5px;
+  font-size: 11px;
 }
 
 .footer-meta-pill:hover {
@@ -2617,12 +2617,12 @@ body.mobile-nav-active #mobile-nav {
 
 .footer-col-title {
   color: #ffffff;
-  font-size: 14.5px;
+  font-size: 13.5px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  margin: 0 0 16px;
-  padding-bottom: 8px;
+  margin: 0 0 11px;
+  padding-bottom: 6px;
   position: relative;
 }
 
@@ -2631,8 +2631,8 @@ body.mobile-nav-active #mobile-nav {
   position: absolute;
   left: 0;
   bottom: 0;
-  width: 30px;
-  height: 2.5px;
+  width: 28px;
+  height: 2px;
   border-radius: 2px;
   background: #50d8af;
 }
@@ -2640,7 +2640,7 @@ body.mobile-nav-active #mobile-nav {
 .footer-links-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 9px 14px;
+  gap: 6px 14px;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -2649,9 +2649,9 @@ body.mobile-nav-active #mobile-nav {
 .footer-links-list a {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   color: #cbd5e1 !important;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 500;
   white-space: nowrap;
   text-decoration: none !important;
@@ -2659,7 +2659,7 @@ body.mobile-nav-active #mobile-nav {
 }
 
 .footer-links-list a i {
-  font-size: 10px;
+  font-size: 9.5px;
   color: #50d8af;
   transition: transform 0.2s ease;
 }
@@ -2676,28 +2676,28 @@ body.mobile-nav-active #mobile-nav {
 .footer-secretariat-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 14px;
-  padding: 14px 16px;
+  border-radius: 12px;
+  padding: 10px 14px;
   backdrop-filter: blur(6px);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 7px;
 }
 
 .footer-secretariat-item {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
-  font-size: 13px;
+  gap: 9px;
+  font-size: 12.5px;
   color: #cbd5e1;
-  line-height: 1.5;
+  line-height: 1.4;
 }
 
 .footer-secretariat-item i {
   color: #50d8af;
-  font-size: 13.5px;
-  margin-top: 3px;
-  width: 16px;
+  font-size: 12.5px;
+  margin-top: 2px;
+  width: 15px;
   text-align: center;
   flex-shrink: 0;
 }
@@ -2716,14 +2716,14 @@ body.mobile-nav-active #mobile-nav {
 }
 
 .footer-bottom-bar {
-  margin-top: 28px;
-  padding-top: 18px;
+  margin-top: 18px;
+  padding-top: 12px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
   padding-right: 52px;
 }
 
@@ -2806,18 +2806,18 @@ body.mobile-nav-active #mobile-nav {
 
 @media (max-width: 767.98px) {
   #footer {
-    padding: 36px 0 68px !important;
+    padding: 24px 0 76px !important;
   }
 
   .footer-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 18px;
   }
 
   .footer-brand-lockup {
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
+    gap: 10px;
   }
 
   .footer-bottom-bar {
@@ -2825,7 +2825,7 @@ body.mobile-nav-active #mobile-nav {
     align-items: center;
     text-align: center;
     padding-right: 0;
-    margin-top: 24px;
+    margin-top: 16px;
   }
 
   #footer .copyright {
